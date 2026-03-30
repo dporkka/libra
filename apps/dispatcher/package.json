@@ -22,7 +22,7 @@
     "@scalar/hono-api-reference": "^0.9.16"
   },
   "devDependencies": {
-    "wrangler": "4.27.0",
+    "wrangler": "4.59.1",
     "@cloudflare/workers-types": "^4.20250903.0",
     "typescript": "^5.9.2",
     "dotenv": "^17.2.2",
